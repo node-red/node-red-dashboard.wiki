@@ -1,3 +1,3 @@
-## Welcome to the node-red-dashboard wiki!
+## Welcome to the node-red-dashboard wiki
 
 ### Design Thoughts
