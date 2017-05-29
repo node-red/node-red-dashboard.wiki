@@ -33,7 +33,7 @@ How do you include multiple things ?
 
 
 ### D) Let a ui_template node be marked as global
-
+Similar to C above but using the ui_template node as the place to add html to.
 
 #### Pluses
 
