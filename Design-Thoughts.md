@@ -1,0 +1,1 @@
+Ability to add external JS, CSS, fonts or other files globally.
