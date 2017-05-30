@@ -40,16 +40,16 @@ The ui_control node is already sort of global in nature in that you only need to
 The ui_control node already has hooks to the page load event so any clients arriving would trigger the inject of the html. 
 
 #### Minuses
-Not a totally obvious place to do this ... but it is a node and does have a decent size edit window as opposed to cramming into the sidebar. (And this would be for more advanced users anyway). 
+Not a totally obvious place to do this - but it is a node and does have a decent size edit window as opposed to cramming into the sidebar, and this would be for more advanced users anyway. 
 
 ### D) Let a ui_template node be marked as global
 Similar to C above but using the ui_template node as the place to add html to.
 
 #### Pluses
-Possibly a more obvious place to add code.
+Possibly a more obvious place to add code, as people are used to adding code here.
 
 #### Minuses
-Having to remember to distinguish between local and global - (not sure if folk understand how that works for existing control nodes let alone this...)
+Having to remember to distinguish between local and global - (not sure if folk understand how that works for existing control nodes or even use that capability as-is)
 
-Would need more work to hook to global events... node would sort of exist in two different places.
+Would need more work to hook to global events... node would sort of exist in two different places. Not obvious it is global.
 
