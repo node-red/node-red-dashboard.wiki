@@ -16,10 +16,10 @@ Add specific fields to the Dashboard sides bar for things like icon selector, po
 Makes specific tasks easier. Simpler for naive users.
 
 #### Minuses
-Not flexible enough to cope with everything people could want to include. EG would the icons be a selectable list (from where?) - or just you can insert a an icon file name here... uurgh. Likewise other files like JS and CSS - what if more than one file ? - Or what about inline css ?
+Not flexible enough to cope with everything people could want to include. EG would the icons be a selectable list (from where?) - or just you can insert an icon file name here... uurgh. Likewise other files like JS and CSS - what if more than one file ? - Or what about inline css ?
 
 ### B) Add general "insert filename here" field to Dashboard sidebar
-Inject the referred to file as part of <head>. 
+Inject the referred to file as part of `<head>`. 
 
 #### Pluses
 Quick win
@@ -32,10 +32,10 @@ How do you include multiple things ?
 
 ### C) Add edit panel to ui_control node 
 
-(which is currently global in style) that can contain lines of *html* including things to add/override - ie like a function/template node - the contents of which get added to the `<HEAD>` section
+(which is currently global in style) that can contain lines of *html* including things to add/override - ie like a function/template node - the contents of which get added to the `<head>` section.
 
 #### Pluses
-The ui_control node is already sort of global in nature in that you only need to add one to your entire flow and it gets all the events and can send to any of the tabs, so adding code here would sort of make sense. (Nothing to prevent you adding multiple widgets of course - and that should work)
+The ui_control node is already sort of global in nature in that you only need to add one to your entire flow and it gets all the events and can send to any of the tabs, so adding code here would sort of make sense. (Nothing to prevent you adding multiple widgets of course - and that should work).
 
 The ui_control node already has hooks to the page load event so any clients arriving would trigger the inject of the html. 
 
