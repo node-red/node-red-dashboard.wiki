@@ -1,7 +1,8 @@
-Users have the need to be able to add in extra js libraries, css files and markup, and also possibly mess with things like the icons and other meta information. All these should be part of the page <head> section, but need to be editable by the user.
+Users have the need to be able to add in extra js libraries, css files and markup, and also possibly mess with things like the icons and other meta information. All these should be part of the page `<head>` section, but need to be editable by the user.
 
 Should this also cover Issue #71 - Yes
-and ability to change touch-icon / favicon etc ? - Yes
+
+And ability to change touch-icon / favicon etc ? - Yes
 
 So far DCJ thinks C is best option... but...
 
