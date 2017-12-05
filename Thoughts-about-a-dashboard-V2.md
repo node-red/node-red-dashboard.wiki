@@ -26,6 +26,7 @@ It is time to start thinking about replacing `angularjs 1.x`.
 | homepage | [angular.io][1] | [emberjs.com][2] | [reactjs.org][3] | [vuejs.org][4] |
 | github url | [angular/angular][5] | [emberjs/ember.js][6] | [facebook/react][7] | [vuejs/vue][8] |
 | github (S/C) | 30.5k/9k | 18.5k/15.2k | 82.7k/9.5k | 75.7k/2.3k |
+| browser support | IE9+ | IE9+?? | IE9+ | IE9+ |
 
 
 [1]: https://angular.io/
