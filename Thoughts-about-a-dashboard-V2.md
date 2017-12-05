@@ -21,4 +21,16 @@ It is time to start thinking about replacing `angularjs 1.x`.
 
 | | Angular | Ember | React | vuejs |
 | --- | --- |  --- | --- | --- |
-| homepage | https://angular.io/ | https://www.emberjs.com/ | https://reactjs.org/ | https://vuejs.org/ |
+| homepage | [angular.io][1] | [emberjs.com][2] | [reactjs.org][3] | [vuejs.org][4] |
+| github url | [angular/angular][5] | [emberjs/ember.js][6] | [facebook/react][7] | [vuejs/vue][8] |
+| github (S/C) | 30.5k/9k | 18.5k/15.2k | 82.7k/9.5k | 75.7k/2.3k |
+
+
+[1]: https://angular.io/
+[2]: https://www.emberjs.com/
+[3]: https://reactjs.org/
+[4]: https://vuejs.org/
+[5]: https://github.com/angular/angular
+[6]: https://github.com/emberjs/ember.js
+[7]: https://github.com/facebook/react
+[8]: https://github.com/vuejs/vue
