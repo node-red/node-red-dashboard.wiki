@@ -11,15 +11,14 @@ It is time to start thinking about replacing `angularjs 1.x`.
 * (DCJ) - must be simple enough for 3rd parties to add widgets as they do nodes today
 * (DCJ) - ideally use same coding skills as per nodes (ie Javascript)
 
-## Comparison of framework directed throw this project
+## Comparison of framework
 ### useful links
 * https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176
 
    - (DCJ) - good read - must say it draws me towards Vue for being lighter/simpler/javascript which is what we need for 3rd parties to get hang of and use.
 
-### framework by framework
-* Angular
-* Ember
-* React
-* vuejs
+### framework by framework matrix (related to `node-red-dashboard`)
 
+| | Angular | Ember | React | vuejs |
+| --- | --- |  --- | --- | --- |
+| homepage | https://angular.io/ | https://www.emberjs.com/ | https://reactjs.org/ | https://vuejs.org/ |
