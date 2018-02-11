@@ -12,6 +12,7 @@ It is time to start thinking about replacing `angularjs 1.x`.
 * (xeor) - Big enough community to get 3rd party devs interested to make widgets.
 * (DCJ) - must be simple enough for 3rd parties to add widgets as they do nodes today
 * (DCJ) - ideally use same coding skills as per nodes (ie Javascript)
+* (xeor @ 2018-02-11) - After spending much more time reading, I think vuejs is a better match for `v2`. It's support for `.vue` bundles containing small components is also very nice for this project.
 
 ## Comparison of framework
 ### useful links
