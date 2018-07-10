@@ -18,13 +18,12 @@ It is time to start thinking about replacing `angularjs 1.x`.
 ## Comparison of framework
 ### useful links
 * https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176
-* https://ilikekillnerds.com/2018/07/why-i-prefer-aurelia-over-angular-react-vue/
-
    - (DCJ) - good read - must say it draws me towards Vue for being lighter/simpler/javascript which is what we need for 3rd parties to get hang of and use.
+* https://ilikekillnerds.com/2018/07/why-i-prefer-aurelia-over-angular-react-vue/
 
 ### framework by framework matrix (related to `node-red-dashboard`)
 
-| | Angular | Ember | React | vuejs |
+| | Angular | Ember | React | vuejs | aurelia |
 | --- | --- |  --- | --- | --- | --- |
 | homepage | [angular.io][1] | [emberjs.com][2] | [reactjs.org][3] | [vuejs.org][4] | [aurelia.io][5] |
 | github url | [angular/angular][6] | [emberjs/ember.js][7] | [facebook/react][8] | [vuejs/vue][9] | [aurelia/framework][10]
