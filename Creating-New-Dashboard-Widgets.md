@@ -53,6 +53,9 @@ To support new widget, following runtime API is exported from Node-RED Dashboard
     **Example:**
     Following example defines calender input widget using [`md-calendar`](https://material.angularjs.org/1.1.6/api/directive/mdCalendar) of AngularJS.
 
+
+![Calendar Widget](https://user-images.githubusercontent.com/30289092/46152763-a7ca0c00-c2ac-11e8-8be1-b7a350de40a7.png)
+
     - Node settings UI:
 
       defines following default parameters 
