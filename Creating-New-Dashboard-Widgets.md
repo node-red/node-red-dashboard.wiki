@@ -1,25 +1,25 @@
 # API for Defining New Dashboard Widgets
 
-In the past, Node-RED Dashboard module did not provide installing user defined widget nodes.  However, new Node-RED Dashboard provides a mechanism for installing new widget node.  This opens the way for creating rich set of graphical user interface nodes in cooperation with open source community.
+In the past, Node-RED Dashboard module did not allow for installing user defined widget nodes.  Version X.Y.Z now provides a mechanism for creating installable widget nodes.  This opens the way for the community to create a richer set of graphical user interface nodes.
 
-## Creating Widget Node
+## Creating a Widget Node
 
-Basic node code (HTML, JavaScript, package.json, …) structure that is needed to define Widget Node is same as the one for normal node definition as described in [Node-RED documentation](https://nodered.org/docs/creating-nodes/).
+The basic node code (HTML, JavaScript, package.json, …) structure that is needed to define a Widget Node is the same as the one for normal node definitions as described in the [Node-RED documentation](https://nodered.org/docs/creating-nodes/).
 
 ## Widget Definition API
 
 Dashboard module (`node-red-dashboard`) exposes an API for defining new widgets.  
-In order to use the API from new widget node, the node must load `node-red-dashboard` module.  
-The dashboard module should be loaded using `RED.require` runtime API instead of standard `require` call in node initialization part.
-The `RED.require` is needed to resolve problems possibility of loading incompatible `node-red-dashboard` module. 
+In order to use the API for a new widget node, the node must load `node-red-dashboard` module.  
+The dashboard module should be loaded using `RED.require` runtime API instead of standard `require` call in the node initialization.
+The `RED.require` is needed to resolve problems possibility of loading incompatible `node-red-dashboard` modules. 
 
 ## API for Widget Definition
 
-To support new widget, following runtime API is exported from Node-RED Dashboard module:
+To support new widgets, the following runtime API is exported from the Node-RED Dashboard module:
 
 - `addWidget(`*options*`)`
 
-  *options* is an JavaScript object that can contain following properties:
+  *options* is an JavaScript object that can contain the following properties:
 
   | #    | name[* - optional]         | description                                                  |
   | :--- | :------------------------- | :----------------------------------------------------------- |
@@ -46,12 +46,12 @@ To support new widget, following runtime API is exported from Node-RED Dashboard
 
   ### HTML code
 
-  - Same as notmal node described at (https://nodered.org/docs/creating-nodes/node-html).  
+  - Same as normal node described at (https://nodered.org/docs/creating-nodes/node-html).  
 
   - Should provide interface for setting group node.
 
     **Example:**
-    Following example defines calender input widget using [`md-calendar`](https://material.angularjs.org/1.1.6/api/directive/mdCalendar) of AngularJS.
+    Following example defines calendar input widget using [`md-calendar`](https://material.angularjs.org/1.1.6/api/directive/mdCalendar) of AngularJS.
 
 
 ![Calendar Widget](https://user-images.githubusercontent.com/30289092/46152763-a7ca0c00-c2ac-11e8-8be1-b7a350de40a7.png)
@@ -86,7 +86,7 @@ To support new widget, following runtime API is exported from Node-RED Dashboard
 
       ```
       <script type="text/x-red" data-help-name="ui_cal">
-          <p>Sample Widget</p>
+          <p>Sample Widget - appears in the Info tab on the right</p>
       </script>
       ```
 
