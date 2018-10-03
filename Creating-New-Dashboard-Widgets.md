@@ -6,6 +6,8 @@ In the past, Node-RED Dashboard module did not allow for installing user defined
 
 The basic node code (HTML, JavaScript, package.json, …) structure that is needed to define a Widget Node is the same as the one for normal node definitions as described in the [Node-RED documentation](https://nodered.org/docs/creating-nodes/).
 
+When naming, please try to stick to the Node-RED conventions, e.g. : node-red-contrib-ui-{your-widget-name}
+
 ## Widget Definition API
 
 Dashboard module (`node-red-dashboard`) exposes an API for defining new widgets.  
