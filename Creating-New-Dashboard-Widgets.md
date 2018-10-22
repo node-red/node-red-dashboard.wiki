@@ -2,6 +2,8 @@
 
 In the past, Node-RED Dashboard module did not allow for installing user defined widget nodes.  Version X.Y.Z now provides a mechanism for creating installable widget nodes.  This opens the way for the community to create a richer set of graphical user interface nodes.
 
+A good example of a simple list widget to copy from can be found here - https://github.com/node-red-hitachi/ui_list
+
 ## Creating a Widget Node
 
 The basic node code (HTML, JavaScript, package.json, …) structure that is needed to define a Widget Node is the same as the one for normal node definitions as described in the [Node-RED documentation](https://nodered.org/docs/creating-nodes/).
