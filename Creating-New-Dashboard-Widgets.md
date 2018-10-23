@@ -1,6 +1,6 @@
 # API for Defining New Dashboard Widgets
 
-In the past, Node-RED Dashboard module did not allow for installing user defined widget nodes.  Version X.Y.Z now provides a mechanism for creating installable widget nodes.  This opens the way for the community to create a richer set of graphical user interface nodes.
+In the past, Node-RED Dashboard module did not allow for installing user defined widget nodes.  Version 2.10.0 now provides a mechanism for creating installable widget nodes.  This opens the way for the community to create a richer set of graphical user interface nodes.
 
 A good example of a simple list widget to copy from can be found here - https://github.com/node-red-hitachi/ui_list
 
