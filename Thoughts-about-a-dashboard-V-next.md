@@ -1,2 +1,1 @@
-**IMPORTANT:** This document is in a VERY early stage... 
-See discussion on Discourse - https://discourse.nodered.org/t/new-dashboard-idea/7998/
+See https://flowfuse.com/blog/dashboard/
